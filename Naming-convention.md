@@ -3,7 +3,8 @@ Each word in a variable and function name has to be separated by an underscore. 
 For position vectors, the name should include the point being referred to and the frame of reference. If the reference frame is not mentioned, then by default, it is the inertial frame of reference. <br/>
 __Examples:__ <br/>
 - Link CoM position vector in its corresponding link frame: link_com_position_link_frame
-- Sensor position on the base in the base frame: base_sensor_position_base_frame
+- Sensor position in inertial frame: base_sensor_position
+- Position vector connecting sensor origin to joints on the base link in the inertial frame: base_arm_joint_to_base_sensor_position
 
 For rotation matrices, the name should start with rot_mat followed by the frame being seen followed by the reference frame. If the reference frame is the inertial frame, then it is not required int he name. <br/>
 __Examples:__ <br/>
