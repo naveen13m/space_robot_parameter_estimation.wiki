@@ -7,9 +7,10 @@
 - Number of links in the system (including the base)
 - Number of time instants
 
-## Run time inputs
-- Pose and twist of the base link (symbolic)
-- Joint angular position and angular velocity (symbolic)
+## Run time inputs (symbolic)
+- Pose and twist of the base link 
+- Joint angular position and angular velocity
+- Initial joint axis orientation
 
 # Output
 - Rank of the global regressor matrix
