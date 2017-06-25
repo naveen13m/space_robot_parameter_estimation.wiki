@@ -15,8 +15,8 @@
 - Joint twist angle (1 X n_l)
 - Link length (1 X n_l)
 - Joint offset (1 X n_l)
-- Joint angular position (n_t X (n_l - 1))
-- Joint angular speed (n_t X (n_l - 1))
+- Joint angular position ((n_l - 1) X n_t)
+- Joint angular speed ((n_l - 1) X n_t)
 
 # Output
 - Rank of the global regressor matrix
