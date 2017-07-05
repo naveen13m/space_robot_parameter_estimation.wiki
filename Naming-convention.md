@@ -4,7 +4,7 @@ For position vectors, the name should include the point being referred to and th
 __Examples:__ <br/>
 - Link CoM position vector in its corresponding link frame: link_com_position_link_frame
 - Sensor position in inertial frame: base_sensor_position
-- Position vector connecting sensor origin to joints on the base link in the inertial frame: base_arm_joint_base_sensor_position
+- Position vector connecting sensor origin to joints on the base link in the inertial frame: base_arm_joint_base_sensor_position_base_sensor
 
 For rotation matrices, the name should start with rot_mat followed by the frame being seen followed by the reference frame. If the reference frame is the inertial frame, then it is not required int he name. <br/>
 __Examples:__ <br/>
