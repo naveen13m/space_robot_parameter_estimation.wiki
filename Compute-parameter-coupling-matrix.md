@@ -9,7 +9,7 @@ To obtain a full dimension GKM certain columns have to be removed which leads to
 
 # Output
 - Reduced parameter vector for all the trajectories
-- Parameter coupling matrix which when multiplied by the decoupled vector produces the reduced parameter vector
+- Parameter coupling matrix (when multiplied by the decoupled vector produces the reduced parameter vector)
 
 # Features required
 - Should work for spatial chains as well
