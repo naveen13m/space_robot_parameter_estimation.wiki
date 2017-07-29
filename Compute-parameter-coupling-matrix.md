@@ -1,5 +1,5 @@
 # Need for the function
-To obtain a full dimension GKM certain columns have to be removed which leads to coupling of dynamic parameters. The reduced GKM can only be multiplied with the coupled dynamic parameter vector to satisfy the momentum laws. Further, when based on the trajectory the consecutive links can be formulated as a compound link with it compound dynamic parameters. A matrix which relates the decoupled dynamic parameters of the links with the coupled simple, as well as compound parameters, is the parameter coupling matrix.
+To obtain a full dimension GKM, certain columns have to be removed which leads to coupling of dynamic parameters. The reduced GKM can only be multiplied with the coupled dynamic parameter vector to satisfy the momentum laws. Further, based on the joint trajectory the consecutive links can be formulated as a compound link with its own compound dynamic parameters. Parameter coupling matrix, when multiplied to the decoupled dynamic parameters, outputs simpled coupled as well as compound coupled parameters.
 
 # Inputs
 ## Run time inputs
